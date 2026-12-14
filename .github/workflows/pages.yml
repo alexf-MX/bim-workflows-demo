@@ -28,6 +28,14 @@ jobs:
         run: |
           mkdir -p site/ai-preview
           cp ai-preview-source/docs/assistant/index.html site/ai-preview/index.html
+          cp ai-preview-source/docs/assistant/widget.js site/ai-preview/widget.js
+          python - <<'PY'
+          from pathlib import Path
+          for p in Path('site').rglob('*.html'):
+              if 'ai-preview' in p.parts: continue
+              s = p.read_text()
+              p.write_text(s.replace('</body>', '<script defer src="/bim-workflows-demo/ai-preview/widget.js"></script></body>'))
+          PY
           python -c "from pathlib import Path; s=Path('site/ai-preview/index.html').read_text(); assert 'CreateMLCEngine' in s and 'Frag das Handbuch' in s"
       - uses: actions/upload-pages-artifact@v3
         with:
