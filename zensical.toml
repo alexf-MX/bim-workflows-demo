@@ -1,0 +1,26 @@
+[project]
+site_name = "BIM & Digital Workflows"
+site_description = "Handbuch – Demonstration"
+site_url = "https://alexf-MX.github.io/bim-workflows-demo/"
+nav = [
+  {"Start" = "index.md"},
+  {"01 · Grundlagen" = "01.md"},
+  {"02 · Projektstart" = "02.md"},
+  {"03 · Externe Informationen" = [
+    {"Übersicht" = "03/index.md"},
+    {"Referenzieren" = "03/referenzieren.md"},
+    {"Integrieren" = "03/integrieren.md"},
+    {"Koordinieren" = "03/koordinieren.md"},
+    {"DWG-Export" = "03/export.md"}
+  ]},
+  {"04 · Archicad" = "04.md"},
+  {"05 · Visualisierung" = "05.md"},
+  {"06 · Zusammenarbeit" = "06.md"},
+  {"07 · Fachkoordination" = "07.md"},
+  {"08 · Mengen und Produktion" = "08.md"},
+  {"09 · Projektabschluss" = "09.md"},
+  {"10 · Wissensdatenbank" = "10.md"}
+]
+[project.theme]
+language = "de"
+features = ["navigation.sections", "navigation.top", "search.highlight", "content.code.copy"]
