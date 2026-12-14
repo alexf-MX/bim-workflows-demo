@@ -117,18 +117,12 @@ Siehe: [Ebenen und Darstellung](../04.md#ebenen-und-darstellung) · [Fachkoordin
 
 ## Tipps & Tricks
 
-!!! tip
-    XREFs entladen: Nicht benötigte XREFs temporär entladen.
+!!! tip "Tipps & Tricks"
 
-!!! tip
-    Arbeitsblätter: XREFs in unabhängigen Arbeitsblättern organisieren.
-
-!!! tip
-    Frühere Planstände: Frühere Planstände temporär als zusätzliche Referenz anhängen.
-
-!!! tip
-    Planvergleich: Unterschiedliche Planstände über die Transparentpause vergleichen.
-
+    - XREFs entladen: Nicht benötigte XREFs temporär entladen.
+    - Arbeitsblätter: XREFs in unabhängigen Arbeitsblättern organisieren.
+    - Frühere Planstände: Frühere Planstände temporär als zusätzliche Referenz anhängen.
+    - Planvergleich: Unterschiedliche Planstände über die Transparentpause vergleichen.
 
 
 !!! note "Screenshot-Platzhalter"
