@@ -26,4 +26,4 @@ nav = [
 ]
 [project.theme]
 language = "de"
-features = ["navigation.sections", "navigation.top", "search.highlight", "content.code.copy"]
+features = ["navigation.top", "search.highlight", "content.code.copy"]
