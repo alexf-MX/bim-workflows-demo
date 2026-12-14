@@ -17,3 +17,5 @@
 - [08 · Mengen, Kosten und Produktion](08.md)
 - [09 · Projektabschluss und Archivierung](09.md)
 - [10 · Wissensdatenbank und Schulungen](10.md)
+
+[Frag das Handbuch – KI-Pilot](assistant/index.html)
