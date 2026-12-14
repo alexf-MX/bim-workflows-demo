@@ -20,6 +20,15 @@ jobs:
           python-version: '3.12'
       - run: pip install zensical
       - run: zensical build
+      - uses: actions/checkout@v4
+        with:
+          ref: ai-browser-pilot
+          path: ai-preview-source
+      - name: Publish isolated AI preview
+        run: |
+          mkdir -p site/ai-preview
+          cp ai-preview-source/docs/assistant/index.html site/ai-preview/index.html
+          python -c "from pathlib import Path; s=Path('site/ai-preview/index.html').read_text(); assert 'CreateMLCEngine' in s and 'Frag das Handbuch' in s"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
