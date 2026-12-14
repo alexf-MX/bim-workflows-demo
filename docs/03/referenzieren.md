@@ -15,14 +15,12 @@ PDF- und Bilddateien dienen als Bestandspläne, Aufmaßpläne, Fachplanerzeichnu
 !!! info
     KK-Vorlage: Für externe Zeichnungen steht die Ebene Import zur Verfügung. Bei Bedarf können projektspezifische Ebenen, Ebenenkombinationen und Grafische Überschreibungsregeln definiert werden.
 
-!!! warning
-    Dateien nicht direkt aus E-Mail-Anhängen oder temporären Download-Ordnern platzieren.
+!!! warning "Achtung"
 
-!!! warning
-    Dateien verknüpfen statt per Copy & Paste einfügen. Dadurch bleiben die Verbindung zur Quelldatei und die Aktualisierungsmöglichkeiten erhalten.
+    - Dateien nicht direkt aus E-Mail-Anhängen oder temporären Download-Ordnern platzieren.
+    - Dateien verknüpfen statt per Copy & Paste einfügen. Dadurch bleiben die Verbindung zur Quelldatei und die Aktualisierungsmöglichkeiten erhalten.
+    - Zeichnungen möglichst nicht in 2D-Elemente zerlegen. Die Verknüpfung geht verloren und zahlreiche zusätzliche Elemente können entstehen.
 
-!!! warning
-    Zeichnungen möglichst nicht in 2D-Elemente zerlegen. Die Verknüpfung geht verloren und zahlreiche zusätzliche Elemente können entstehen.
 
 !!! tip
     Falls eine Zerlegung erforderlich ist, diese vorzugsweise in einer separaten Archicad-Datei durchführen und nur die benötigten Elemente übernehmen.
@@ -90,20 +88,14 @@ Bei geändertem Dateinamen oder Speicherort die Zeichnung mit der neuen Quelldat
 !!! warning "Drag & Drop bei Bilddateien"
     Beim direkten Ziehen einer Bilddatei aus dem Explorer entsteht eine Abbildung, keine verknüpfte externe Zeichnung.
 
-!!! tip
-    Bilddateien über „Externe Zeichnung platzieren“ verknüpfen.
+!!! tip "Tipps & Tricks"
 
-!!! tip
-    PDF-Seite ersetzen: Die PDF-Seite einer platzierten Zeichnung über das Kontextmenü ersetzen.
+    - Bilddateien über „Externe Zeichnung platzieren“ verknüpfen.
+    - PDF-Seite ersetzen: Die PDF-Seite einer platzierten Zeichnung über das Kontextmenü ersetzen.
+    - Zeichnungsrahmen: Zeichnungsrahmen auf relevante Bereiche reduzieren.
+    - Ebenen sperren: Zeichnungsebenen gegen unbeabsichtigtes Verschieben oder Bearbeiten sperren.
+    - Planvergleich: Unterschiedliche Planstände über die Transparentpause vergleichen.
 
-!!! tip
-    Zeichnungsrahmen: Zeichnungsrahmen auf relevante Bereiche reduzieren.
-
-!!! tip
-    Ebenen sperren: Zeichnungsebenen gegen unbeabsichtigtes Verschieben oder Bearbeiten sperren.
-
-!!! tip
-    Planvergleich: Unterschiedliche Planstände über die Transparentpause vergleichen.
 
 ## DWG als externe Zeichnung platzieren
 
