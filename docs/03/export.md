@@ -103,17 +103,14 @@ Exportierte DWG-Dateien mit DWG TrueView 2026 überprüfen.
 
 ## Tipps & Tricks
 
-!!! tip
-    Prüfungsordner: DWG-Dateien zunächst in einen leeren Prüfungsordner exportieren. Dadurch lassen sich zusätzlich erzeugte Referenzdateien leichter erkennen.
+!!! tip "Tipps & Tricks"
 
-!!! tip
-    Ebenenkombinationen: Separate Ebenenkombinationen für die Datenübergabe verwenden, um nur die benötigten Planungsinformationen zu exportieren.
+    - Prüfungsordner: DWG-Dateien zunächst in einen leeren Prüfungsordner exportieren. Dadurch lassen sich zusätzlich erzeugte Referenzdateien leichter erkennen.
+    - Ebenenkombinationen: Separate Ebenenkombinationen für die Datenübergabe verwenden, um nur die benötigten Planungsinformationen zu exportieren.
+    - Publisher-Sets: Wiederkehrende Exporte über Publisher-Sets standardisieren. Dadurch werden Zeit gespart und Fehler durch manuelle Exporte reduziert.
 
-!!! tip
-    Publisher-Sets: Wiederkehrende Exporte über Publisher-Sets standardisieren. Dadurch werden Zeit gespart und Fehler durch manuelle Exporte reduziert.
 
 ---
-
 
 
 !!! note "Screenshot-Platzhalter"
